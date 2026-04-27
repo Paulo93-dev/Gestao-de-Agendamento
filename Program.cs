@@ -55,10 +55,10 @@ namespace MedManager
                         break;
                     case "4":
                         sistemaAtivo = false;
-                        Console.WriteLine("A encerrar sistema... Até breve!");
+                        Console.WriteLine("Encerrando sistema... Até breve!");
                         break;
                     default:
-                        Console.WriteLine("Opção inválida! Prime qualquer tecla para tentar novamente.");
+                        Console.WriteLine("Opção inválida! Precione qualquer tecla para tentar novamente.");
                         Console.ReadKey();
                         break;
                 }
@@ -109,7 +109,7 @@ namespace MedManager
             baseDadosPacientes.Add(novo);
 
             Console.WriteLine("\nPaciente registado com sucesso!");
-            Console.WriteLine("Prime qualquer tecla para voltar ao menu.");
+            Console.WriteLine("Precione qualquer tecla para voltar ao menu.");
             Console.ReadKey();
         }
 
@@ -130,7 +130,7 @@ namespace MedManager
                 }
             }
 
-            Console.WriteLine("\nPrime qualquer tecla para voltar.");
+            Console.WriteLine("\nPrecione qualquer tecla para voltar.");
             Console.ReadKey();
         }
 
